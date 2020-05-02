@@ -29,6 +29,6 @@ Welcome to the tec-SPEECH wiki!
 ## References
 
 ## Iterate, new hypotheses or predictions
-
+Walsh-function 
 
 
