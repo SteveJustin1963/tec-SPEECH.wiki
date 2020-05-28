@@ -31,6 +31,6 @@ http://kth.s3-website-eu-west-1.amazonaws.com/ie1206/tools/pictalk/speechsynt_en
 
 
 ## Iterate, new hypotheses or predictions
-Walsh-function 
+https://en.wikipedia.org/wiki/Walsh_function
 
 
