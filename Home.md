@@ -27,6 +27,8 @@ Welcome to the tec-SPEECH wiki!
 ## Acknowledgements
 
 ## References
+http://kth.s3-website-eu-west-1.amazonaws.com/ie1206/tools/pictalk/speechsynt_en.htm
+
 
 ## Iterate, new hypotheses or predictions
 Walsh-function 
