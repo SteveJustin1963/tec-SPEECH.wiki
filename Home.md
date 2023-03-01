@@ -14,3 +14,12 @@ Machine learning algorithms, such as neural networks, can also be used to genera
 Overall, allophone synthesis is an important component of speech synthesis systems, as it helps to generate more natural-sounding speech that is more closely aligned with the phonetic variations that occur in natural language.
 
 ## voice to text
+There are several chips or microcontrollers that can perform speech recognition and speech-to-text conversion, but the level of complexity and accuracy of the output will depend on the specific chip and its capabilities.
+
+One popular chip for speech recognition is the EasyVR 3 from Veear, which can recognize pre-defined voice commands and perform speech-to-text conversion. It can be programmed using a simple graphical user interface and supports multiple languages.
+
+Another option is the AI Speech Recognition module from Seeed Studio, which is based on the XFS5152CE chip from Chinese manufacturer Xinjie. This module can perform speech recognition and speech-to-text conversion for English and several other languages and supports UART and I2C interfaces for communication with other devices.
+
+It is worth noting that while these chips can perform basic speech recognition and text conversion, the accuracy and complexity of the output will not be comparable to more advanced natural language processing systems. If you require more advanced functionality, you may need to use a more powerful processor or cloud-based services that can perform natural language processing.
+
+
