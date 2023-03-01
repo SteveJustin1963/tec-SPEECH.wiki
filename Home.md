@@ -12,3 +12,5 @@ Statistical models use probabilistic algorithms to determine the most likely all
 Machine learning algorithms, such as neural networks, can also be used to generate allophones. These models are trained on large datasets of speech and can learn to generate appropriate allophones based on the surrounding phonetic context.
 
 Overall, allophone synthesis is an important component of speech synthesis systems, as it helps to generate more natural-sounding speech that is more closely aligned with the phonetic variations that occur in natural language.
+
+## voice to text
