@@ -16,10 +16,19 @@ Overall, allophone synthesis is an important component of speech synthesis syste
 ## voice to text
 There are several chips or microcontrollers that can perform speech recognition and speech-to-text conversion, but the level of complexity and accuracy of the output will depend on the specific chip and its capabilities.
 
+## EasyVR 3 from Veear
 One popular chip for speech recognition is the EasyVR 3 from Veear, which can recognize pre-defined voice commands and perform speech-to-text conversion. It can be programmed using a simple graphical user interface and supports multiple languages.
 
+## XFS5152CE 
 Another option is the AI Speech Recognition module from Seeed Studio, which is based on the XFS5152CE chip from Chinese manufacturer Xinjie. This module can perform speech recognition and speech-to-text conversion for English and several other languages and supports UART and I2C interfaces for communication with other devices.
 
-It is worth noting that while these chips can perform basic speech recognition and text conversion, the accuracy and complexity of the output will not be comparable to more advanced natural language processing systems. If you require more advanced functionality, you may need to use a more powerful processor or cloud-based services that can perform natural language processing.
+## cloud-based services 
+that can perform natural language processing.
+
+## Waveshare Speech Recognition Module 
+This is a speech recognition module from Waveshare that can recognize up to 200 voice commands and output ASCII text over a serial interface. It can be programmed using Arduino or Raspberry Pi and is available for around $15.
+
+## JQ6500 Voice Sound Module 
+This is a low-cost voice sound module from JQ6500 that can store up to 10,000 audio files and output ASCII text over a serial interface. It supports MP3 format and can be controlled using a simple serial protocol. It is available for around $5.
 
 
