@@ -27,8 +27,4 @@ that can perform natural language processing.
 
 ## Waveshare Speech Recognition Module 
 This is a speech recognition module from Waveshare that can recognize up to 200 voice commands and output ASCII text over a serial interface. It can be programmed using Arduino or Raspberry Pi and is available for around $15.
-
-## JQ6500 Voice Sound Module 
-This is a low-cost voice sound module from JQ6500 that can store up to 10,000 audio files and output ASCII text over a serial interface. It supports MP3 format and can be controlled using a simple serial protocol. It is available for around $5.
-
-
+ 
