@@ -63,4 +63,5 @@ In this example code, the program establishes a serial connection to COM1 with a
 
 Note that you may need to adjust the code to fit your specific use case, such as changing the COM port or baud rate to match your hardware setup.
 
-
+## Beautiful Soup - https://en.wikipedia.org/wiki/Beautiful_Soup_(HTML_parser)
+is a Python package for parsing HTML and XML documents (including having malformed markup, i.e. non-closed tags, so named after tag soup). It creates a parse tree for parsed pages that can be used to extract data from HTML, which is useful for web scraping.
